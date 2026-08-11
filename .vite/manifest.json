@@ -1,0 +1,213 @@
+{
+  "_app-elements-Bezp_oWP.js": {
+    "file": "_next/static/chunks/app-elements-Bezp_oWP.js",
+    "name": "app-elements",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "_framework-B91aVXPm.js",
+      "_hash-D0ldriCF.js",
+      "_record-BdkTR7AP.js"
+    ]
+  },
+  "_app-rsc-cache-busting-Xp9urIKH.js": {
+    "file": "_next/static/chunks/app-rsc-cache-busting-Xp9urIKH.js",
+    "name": "app-rsc-cache-busting",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "_app-rsc-render-mode-DguYlzvW.js",
+      "_headers-m1g5peVz.js",
+      "_deployment-id-DFhHa9wO.js",
+      "_hash-D0ldriCF.js"
+    ]
+  },
+  "_app-rsc-render-mode-DguYlzvW.js": {
+    "file": "_next/static/chunks/app-rsc-render-mode-DguYlzvW.js",
+    "name": "app-rsc-render-mode",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js"
+    ]
+  },
+  "_deployment-id-DFhHa9wO.js": {
+    "file": "_next/static/chunks/deployment-id-DFhHa9wO.js",
+    "name": "deployment-id"
+  },
+  "_framework-B91aVXPm.js": {
+    "file": "_next/static/chunks/framework-B91aVXPm.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js"
+    ]
+  },
+  "_hash-D0ldriCF.js": {
+    "file": "_next/static/chunks/hash-D0ldriCF.js",
+    "name": "hash"
+  },
+  "_headers-m1g5peVz.js": {
+    "file": "_next/static/chunks/headers-m1g5peVz.js",
+    "name": "headers",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "_protocol-headers-URL33uU5.js"
+    ]
+  },
+  "_navigation-errors-D1wi60Bi.js": {
+    "file": "_next/static/chunks/navigation-errors-D1wi60Bi.js",
+    "name": "navigation-errors",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "_framework-B91aVXPm.js"
+    ]
+  },
+  "_parsers-DRaBOcSD.js": {
+    "file": "_next/static/chunks/parsers-DRaBOcSD.js",
+    "name": "parsers",
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "app/components/AppHeader.tsx",
+      "_framework-B91aVXPm.js"
+    ]
+  },
+  "_protocol-headers-URL33uU5.js": {
+    "file": "_next/static/chunks/protocol-headers-URL33uU5.js",
+    "name": "protocol-headers"
+  },
+  "_query-DWOJKAZx.js": {
+    "file": "_next/static/chunks/query-DWOJKAZx.js",
+    "name": "query"
+  },
+  "_record-BdkTR7AP.js": {
+    "file": "_next/static/chunks/record-BdkTR7AP.js",
+    "name": "record"
+  },
+  "_rolldown-runtime-D8crsZiy.js": {
+    "file": "_next/static/chunks/rolldown-runtime-D8crsZiy.js",
+    "name": "rolldown-runtime"
+  },
+  "_templates-DGs2YFi6.js": {
+    "file": "_next/static/chunks/templates-DGs2YFi6.js",
+    "name": "templates",
+    "imports": [
+      "app/components/AppHeader.tsx"
+    ]
+  },
+  "app/components/AppHeader.tsx": {
+    "file": "_next/static/chunks/AppHeader-PBg3M9Sd.js",
+    "name": "AppHeader",
+    "src": "app/components/AppHeader.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-B91aVXPm.js",
+      "_deployment-id-DFhHa9wO.js",
+      "_protocol-headers-URL33uU5.js",
+      "_query-DWOJKAZx.js",
+      "_record-BdkTR7AP.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
+      "virtual:vinext-app-browser-entry",
+      "_app-elements-Bezp_oWP.js",
+      "_app-rsc-cache-busting-Xp9urIKH.js",
+      "_app-rsc-render-mode-DguYlzvW.js",
+      "_headers-m1g5peVz.js"
+    ]
+  },
+  "app/components/DiagramStudio.tsx": {
+    "file": "_next/static/chunks/DiagramStudio-BhpN0Pvw.js",
+    "name": "DiagramStudio",
+    "src": "app/components/DiagramStudio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "app/components/AppHeader.tsx",
+      "_parsers-DRaBOcSD.js",
+      "_templates-DGs2YFi6.js",
+      "_framework-B91aVXPm.js"
+    ]
+  },
+  "app/components/HomePage.tsx": {
+    "file": "_next/static/chunks/HomePage-Blt-wlsl.js",
+    "name": "HomePage",
+    "src": "app/components/HomePage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "app/components/AppHeader.tsx",
+      "_templates-DGs2YFi6.js",
+      "_framework-B91aVXPm.js"
+    ]
+  },
+  "app/components/PwaRegistration.tsx": {
+    "file": "_next/static/chunks/PwaRegistration-B5fU5NS-.js",
+    "name": "PwaRegistration",
+    "src": "app/components/PwaRegistration.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "_framework-B91aVXPm.js"
+    ]
+  },
+  "app/features/three-line-table/ThreeLineTableStudio.tsx": {
+    "file": "_next/static/chunks/ThreeLineTableStudio-BDE7IRjW.js",
+    "name": "ThreeLineTableStudio",
+    "src": "app/features/three-line-table/ThreeLineTableStudio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "app/components/AppHeader.tsx",
+      "_parsers-DRaBOcSD.js",
+      "_templates-DGs2YFi6.js",
+      "_framework-B91aVXPm.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js": {
+    "file": "_next/static/chunks/hybrid-client-route-owner-CwBPx42K.js",
+    "name": "hybrid-client-route-owner",
+    "src": "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "virtual:vinext-app-browser-entry",
+      "_protocol-headers-URL33uU5.js",
+      "_query-DWOJKAZx.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "_next/static/chunks/layout-segment-context-Cr3QX35h.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-B91aVXPm.js",
+      "_navigation-errors-D1wi60Bi.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "_next/static/chunks/index-Dm0BlQqV.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-D8crsZiy.js",
+      "_framework-B91aVXPm.js",
+      "_app-elements-Bezp_oWP.js",
+      "_app-rsc-cache-busting-Xp9urIKH.js",
+      "_headers-m1g5peVz.js",
+      "_navigation-errors-D1wi60Bi.js",
+      "_hash-D0ldriCF.js",
+      "_record-BdkTR7AP.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/internal/hybrid-client-route-owner.js",
+      "app/components/HomePage.tsx",
+      "virtual:vinext-app-browser-entry",
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "app/components/AppHeader.tsx",
+      "app/features/three-line-table/ThreeLineTableStudio.tsx",
+      "app/components/PwaRegistration.tsx",
+      "app/components/DiagramStudio.tsx"
+    ]
+  }
+}

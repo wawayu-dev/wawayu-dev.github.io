@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime-D8crsZiy.js";import{r as t}from"./framework-B91aVXPm.js";var n=e(t(),1);function r(){return(0,n.useEffect)(()=>{`serviceWorker`in navigator&&navigator.serviceWorker.register(`/sw.js`).catch(()=>void 0)},[]),null}export{r as PwaRegistration};

@@ -1,0 +1,12 @@
+{
+  "name": "图研工坊 - 离线毕设图表工作台",
+  "short_name": "图研工坊",
+  "description": "离线生成三线表、ER、UML 与系统分析图表",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#173f8f",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
